@@ -15,8 +15,10 @@
 
 | Project | What it does | Tech |
 |---|---|---|
-| [**AstroTask**](https://github.com/riyakumari0/Task_management_system) | Role-based task portal for AI evaluation teams: admin approval, project boards, XP levels, support tickets, Google / X / Facebook login | Next.js, TypeScript, Prisma, JWT, OAuth 2.0 |
+| [**AstroTask**](https://github.com/riyakumari0/Task_management_system) | Role-based task portal for AI evaluation teams: admin approval, project boards, XP levels, AI support triage, Google / X / Facebook login. Docker image + CI with end-to-end tests | Next.js, TypeScript, Prisma, Gemini API, Docker, GitHub Actions |
 | [**Inside & Out**](https://github.com/riyakumari0/Inside_out) | AI wardrobe stylist: tags your clothes, builds colour-matched outfits for any event, makes moodboards | React, Django REST, Gemini API, Docker |
+| [**Loop X-Ray**](https://github.com/riyakumari0/loop-xray) | Finds hidden slow spots in Python code and estimates Big-O, then times it in the browser to prove it | Python AST, Pyodide (WebAssembly), JavaScript |
+| [**Greedy on Trial**](https://github.com/riyakumari0/greedy-court) | Tests a greedy rule on thousands of random inputs against exact dynamic programming and finds the smallest counterexample | Python, Dynamic Programming, JavaScript |
 | [**RAG Quest**](https://github.com/riyakumari0/Rag-quest) · [live](https://rag-quest-theta.vercel.app/) | Interactive course that teaches Retrieval-Augmented Generation step by step | Python, BM25, Gemini API, Vercel |
 
 ## 💻 Tech Stack
